@@ -1,0 +1,6 @@
+{
+  "name": "Yummy Word Chef",
+  "description": "Interactive English food vocabulary slicing and plate-sorting game for primary school learners covering cheese, soup, pasta, vegetables, and sandwich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
